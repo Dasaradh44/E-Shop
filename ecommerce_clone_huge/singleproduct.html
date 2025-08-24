@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product - E-Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Primary Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">E-Shop</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="primaryNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+                    <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Details -->
+    <div class="container products-container py-5">
+        <h1 class="mb-4">Product Details</h1>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=600" class="img-fluid rounded" alt="Laptop">
+            </div>
+            <div class="col-md-6">
+                <div class="card product-card">
+                    <div class="card-body">
+                        <h2 class="card-title">Laptop</h2>
+                        <p class="card-text text-success fs-4">$19.99</p>
+                        <p class="card-text">
+                            This high-performance laptop features a sleek design, powerful processor, and long-lasting battery life, perfect for both work and entertainment. With a vibrant display and ample storage, it’s ideal for professionals and students alike.
+                        </p>
+                        <div class="mt-4">
+                            <a href="cart.html" class="btn btn-primary me-2">Add to Cart</a>
+                            <a href="checkout.html" class="btn btn-success">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+ <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">E-Shop</h5>
+                    <p>Shop with confidence. We bring you the latest and greatest products at unbeatable prices.</p>
+                </div>
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">Products</h5>
+                    <p><a href="electronic.html" class="text-white text-decoration-none">Electronics</a></p>
+                    <p><a href="fashion.html" class="text-white text-decoration-none">Fashion</a></p>
+                    <p><a href="electronic.html" class="text-white text-decoration-none">Home Appliances</a></p>
+                </div>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">Useful Links</h5>
+                    <p><a href="index.html" class="text-white text-decoration-none">Home</a></p>
+                    <p><a href="products.html" class="text-white text-decoration-none">Products</a></p>
+                    <p><a href="contact.html" class="text-white text-decoration-none">Contact</a></p>
+                </div>
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold">Contact</h5>
+                    <p><i class="fas fa-home mr-3"></i> 123 Main Street, City, Country</p>
+                    <p><i class="fas fa-envelope mr-3"></i> info@eshop.com</p>
+                    <p><i class="fas fa-phone mr-3"></i> +123 456 7890</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-4"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-4"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-4"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
